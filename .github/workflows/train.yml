@@ -17,7 +17,7 @@ jobs:
     runs-on: ubuntu-20.04
     
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2.8.0
       - name: Install dependencies
         run: |
           sudo apt-get update && sudo apt-get install -y python3 python3-pip
@@ -38,13 +38,13 @@ jobs:
 
 
       - name: Upload sources to artifacts
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: model.onnx
           path: scripts/model.onnx
 
       - name: Upload sources to artifacts
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: model.onnx.h5
           path: scripts/model.onnx.h5
